@@ -75,32 +75,9 @@ To regenerate the chart images:
 python scripts/make_dashboard_images.py
 ```
 
-## Folder structure
-
-```
-sales-dashboard-project/
-├── data/
-│   ├── raw_sales_data.csv
-│   └── cleaned_sales_data.csv
-├── images/
-│   └── (dashboard chart images)
-├── scripts/
-│   ├── generate_raw_data.py
-│   ├── clean_and_analyze.py
-│   └── make_dashboard_images.py
-├── requirements.txt
-└── README.md
-```
-
-## Running it locally
-
 ```bash
 pip install -r requirements.txt
 python scripts/generate_raw_data.py
 python scripts/clean_and_analyze.py
 python scripts/make_dashboard_images.py
 ```
-
-## Notes
-
-The dataset here is synthetic (built to mimic a real company's sales export) since the original data was internal and confidential. The cleaning logic and dashboard structure reflect the actual approach used on the real project.
